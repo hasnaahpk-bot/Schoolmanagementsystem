@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { useEvents } from "../../context/EventsContext";
+import { useEvents } from "../../CONTEXT/EventsContext";
 
 const StudentEvents = () => {
   const { events, addEvent } = useEvents();
